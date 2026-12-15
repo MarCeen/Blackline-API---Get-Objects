@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated output folder (space escaped)
+Output\ Files/
+
+# Environment variables & secrets
+.env
+!.env.example
